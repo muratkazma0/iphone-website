@@ -1,4 +1,4 @@
-# iPhone Website
+# Iphone Website
 
 Modern and interactive iPhone 15 Pro showcase website. Built with React, Three.js and GSAP, featuring Apple's design language in a professional frontend application.
 
